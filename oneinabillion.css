@@ -75,7 +75,7 @@ color: rgba(var(--main));
 }
 
 .oiab-tag a {
-  font-size: 20px;
+  font-size: 16px;
   color: #fff;
     letter-spacing: 2px; 
 text-transform: lowercase; 
